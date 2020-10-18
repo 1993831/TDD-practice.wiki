@@ -17,7 +17,7 @@
 ### Describe min
 
 
-* verify that two number should not be same value
+* it should return 3 if number are same like 3 and 3
 * it should return -5 if compare -5 and -3
 * it should return -2 if compare 0 and -2
 
@@ -26,7 +26,7 @@
 
 * it should return 20 if number 10 and 20
 * it should return 10.5 when number 9.5 and 7.5
-* * it should return 20 if number are 20 and -20
+* it should return 20 if number are 20 and -20
 
 ### describe head
 
@@ -43,7 +43,7 @@
 ### Describe mid[array]
 
 * it should return 10 if array [5,10,15]
-* it should return 'A' if array['B','A','C']
+* it should return 2.5  if array length even[1,2,3,4] (i.e.2+3/2 )
 * it should return 10 if array[10,10,12]
 
 ### Describe total
@@ -55,7 +55,7 @@
 ### Describe average
 * it should return 20  when numbers are[10,20,30]
 * if array empty automatically it return null
-* it should return 0 if numbers are[1,1,1,1,1,1,1,1,1,1]
+* it should return 1 if numbers are[1,1,1,1,1,1,1,1,1,1]
 
 ### Describe smallest
 
@@ -65,7 +65,7 @@
 
 ### Describe largest
 
-* two number should not be same
+* it should return 2 if number [1,2,2]
 * it should return 15 if compare 12,11,15
 * it should return null if array is empty 
 
